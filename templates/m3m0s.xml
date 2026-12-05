@@ -13,12 +13,14 @@
   <Category>Tools:Utilities</Category>
   <WebUI>http://[IP]:[PORT:19234]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/rafaelvieiras/unraid-templates/main/templates/m3m0s.xml</TemplateURL>
-  <Icon>https://raw.githubusercontent.com/rafaelvieiras/m3m0s/main/site/public/icon-512.png</Icon>
+  <Icon>https://raw.githubusercontent.com/rafaelvieiras/unraid-templates/main/icons/m3m0s.png</Icon>
   <ExtraParams>--user 99:100</ExtraParams>
   <PostArgs/>
   <CPUset/>
-  <Date>2026-11-18</Date>
-  <Changes>Dropped the legacy Networking/Data/Environment blocks (they duplicate the Config entries and broke a recreate on 17/nov); M3M0S_DATA_DIR moved into a Config entry, because the image default is ~/.m3m0s/data.
+  <Date>2026-12-05</Date>
+  <Changes>Icon moved to this repository (icons/m3m0s.png, 256x256) like the other templates here, so it does not depend on the app repository layout.
+Image 0.9.0 in production: raw fallbacks (no durable fact) stay out of injection, the injected block carries distinct facts, and a cancelled read is counted instead of logged. No new environment variable, no new volume — the configuration surface is unchanged, so only the icon and this note changed.
+Dropped the legacy Networking/Data/Environment blocks (they duplicate the Config entries and broke a recreate on 17/nov); M3M0S_DATA_DIR moved into a Config entry, because the image default is ~/.m3m0s/data.
 Initial template. Image 0.8.1.</Changes>
   <MinVer>6.9</MinVer>
   <License>MIT</License>
